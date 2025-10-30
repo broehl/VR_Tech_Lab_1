@@ -1,0 +1,2125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 9
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 12
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 1
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!4 &65482154 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+    type: 3}
+  m_PrefabInstance: {fileID: 1247149465}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &203844586
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 203844589}
+  - component: {fileID: 203844588}
+  - component: {fileID: 203844587}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &203844587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 203844586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_LightLayerMask: 1
+  m_RenderingLayers: 1
+  m_CustomShadowLayers: 0
+  m_ShadowLayerMask: 1
+  m_ShadowRenderingLayers: 1
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+--- !u!108 &203844588
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 203844586}
+  m_Enabled: 1
+  serializedVersion: 10
+  m_Type: 1
+  m_Shape: 0
+  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize: 10
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+--- !u!4 &203844589
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 203844586}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1001 &777742344
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 65482154}
+    m_Modifications:
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4224636915255053766, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7313654230448209575, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_Name
+      value: XR Interaction Setup
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696548424635294051, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.409
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696548424635294051, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.874
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696548424635294051, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.002
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 895f6f3c2d334633b5800312285058d2, type: 3}
+--- !u!4 &777742345 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4134505312059479865, guid: 895f6f3c2d334633b5800312285058d2,
+    type: 3}
+  m_PrefabInstance: {fileID: 777742344}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1080510057
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1080510059}
+  - component: {fileID: 1080510058}
+  m_Layer: 0
+  m_Name: Spline
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1080510058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1080510057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 598e68924c9f6324bbfd049d3bae754c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  editorDrawPivot: 1
+  editorPathColor: {r: 1, g: 1, b: 1, a: 1}
+  editorAlwaysDraw: 1
+  editorDrawThickness: 0
+  editorBillboardThickness: 1
+  isNewlyCreated: 0
+  editorUpdateMode: 0
+  multithreaded: 0
+  updateMode: 0
+  triggerGroups: []
+  _spline:
+    points:
+    - _type: 0
+      position: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -17.447159, y: 0.019082632, z: -19.631716}
+      tangent2: {x: -17.281422, y: 0.019082736, z: 14.691744}
+    - _type: 0
+      position: {x: -17.162436, y: 0.019082686, z: 19.757812}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -18.388474, y: 0.019082684, z: 18.393555}
+      tangent2: {x: -15.936398, y: 0.019082684, z: 21.12207}
+    - _type: 0
+      position: {x: -3.2438657, y: 0.019082686, z: 19.805664}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -4.033203, y: 0.019082686, z: 18.652588}
+      tangent2: {x: -2.4545283, y: 0.019082686, z: 20.95874}
+    - _type: 0
+      position: {x: -1.1396484, y: 0.019082686, z: 25.733154}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -1.7724409, y: 0.019082688, z: 23.141357}
+      tangent2: {x: -0.50685596, y: 0.019082688, z: 28.324951}
+    - _type: 0
+      position: {x: -0.5151044, y: 0.019082686, z: 44.199516}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: 0.38237882, y: 0.019082684, z: 42.600204}
+      tangent2: {x: -1.4125876, y: 0.019082684, z: 45.79883}
+    - _type: 0
+      position: {x: -6.7762046, y: 0.019082686, z: 46.48047}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -6.596709, y: 0.019082684, z: 46.222656}
+      tangent2: {x: -6.9557004, y: 0.019082684, z: 46.73828}
+    - _type: 0
+      position: {x: -11.865234, y: 0.019082686, z: 51.239502}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -10.951172, y: 0.019082686, z: 47.133545}
+      tangent2: {x: -12.779297, y: 0.019082686, z: 55.34546}
+    - _type: 0
+      position: {x: -12.630859, y: 0.019082686, z: 64.19971}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -9.628906, y: 0.019082686, z: 60.498047}
+      tangent2: {x: -15.6328125, y: 0.019082686, z: 67.90137}
+    - _type: 0
+      position: {x: -29.564453, y: 0.019082686, z: 65.04834}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -29.564453, y: 0.019082665, z: 65.04834}
+      tangent2: {x: -29.564453, y: 0.019082665, z: 65.04834}
+    - _type: 0
+      position: {x: -31.871094, y: 0.019082686, z: 57.706787}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -31.871094, y: 0.019082688, z: 57.706787}
+      tangent2: {x: -31.871094, y: 0.019082688, z: 57.706787}
+    - _type: 0
+      position: {x: -31.669922, y: 0.019082686, z: 35.5271}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -32.171875, y: 0.019082686, z: 37.995117}
+      tangent2: {x: -31.167969, y: 0.019082686, z: 33.059082}
+    - _type: 0
+      position: {x: -26.925781, y: 0.019082686, z: 32.160522}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -26.925781, y: 0.019082695, z: 32.160522}
+      tangent2: {x: -26.925781, y: 0.019082695, z: 32.160522}
+    - _type: 0
+      position: {x: -15.625, y: 0.019082686, z: 32.180298}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -17.558594, y: 0.019082686, z: 30.95227}
+      tangent2: {x: -13.691406, y: 0.019082686, z: 33.408325}
+    - _type: 0
+      position: {x: -12.396484, y: 0.019082686, z: 38.98938}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -12.396484, y: 0.019082695, z: 38.98938}
+      tangent2: {x: -12.396484, y: 0.019082695, z: 38.98938}
+    - _type: 0
+      position: {x: -10.529297, y: 0.019082686, z: 43.296997}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -13.0234375, y: 0.019082686, z: 40.444824}
+      tangent2: {x: -8.035156, y: 0.019082686, z: 46.14917}
+    - _type: 0
+      position: {x: -3.109375, y: 0.019082686, z: 46.927734}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -3.109375, y: 0.019082665, z: 46.927734}
+      tangent2: {x: -3.109375, y: 0.019082665, z: 46.927734}
+    - _type: 0
+      position: {x: -0.70121026, y: 0.019082686, z: 41.542023}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -0.70121026, y: 0.019082688, z: 41.542023}
+      tangent2: {x: -0.70121026, y: 0.019082688, z: 41.542023}
+    - _type: 0
+      position: {x: -1.6986485, y: 0.019082686, z: 28.715595}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -1.6986485, y: 0.019082688, z: 28.715595}
+      tangent2: {x: -1.6986485, y: 0.019082688, z: 28.715595}
+    - _type: 0
+      position: {x: -5.675762, y: 0.019082686, z: 23.139765}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -5.675762, y: 0.019082688, z: 23.139765}
+      tangent2: {x: -5.675762, y: 0.019082688, z: 23.139765}
+    - _type: 0
+      position: {x: -19.354292, y: 0.019082686, z: 22.793432}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -19.354292, y: 0.019082688, z: 22.793432}
+      tangent2: {x: -19.354292, y: 0.019082688, z: 22.793432}
+    - _type: 0
+      position: {x: -21.934958, y: 0.019082686, z: 17.533733}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -21.934958, y: 0.019082688, z: 17.533733}
+      tangent2: {x: -21.934958, y: 0.019082688, z: 17.533733}
+    - _type: 0
+      position: {x: -21.68925, y: 0.019082686, z: -7.445429}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -21.68925, y: 0.019082688, z: -7.445429}
+      tangent2: {x: -21.68925, y: 0.019082688, z: -7.445429}
+    - _type: 0
+      position: {x: -17.07058, y: 0.019082686, z: -7.572324}
+      color: {r: 1, g: 1, b: 1, a: 1}
+      normal: {x: 0, y: 1, z: 0}
+      size: 1
+      tangent: {x: -17.07058, y: 0.019082688, z: -7.572324}
+      tangent2: {x: -17.07058, y: 0.019082688, z: -7.572324}
+    type: 2
+    linearAverageDirection: 1
+    customValueInterpolation:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    customNormalInterpolation:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    sampleRate: 10
+    closed: 1
+    _knotParametrization: 0
+  _originalSamplePercents: []
+  _is2D: 0
+  hasSamples: 1
+  _optimizeAngleThreshold: 0.5
+  _space: 1
+  _sampleMode: 0
+  _subscribers:
+  - {fileID: 1854851019}
+  _rawSamples:
+  - position: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.004828665, y: 0.0000000029665836, z: 0.9999884}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0
+  - position: {x: -17.375904, y: 0.019082697, z: 2.767332}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.009649079, y: 0.0000000020692634, z: 0.99995345}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.004830917874396135
+  - position: {x: -17.446669, y: 0.019082706, z: 7.099162}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.023185296, y: 0.0000000010981376, z: 0.9997312}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.00966183574879227
+  - position: {x: -17.547579, y: 0.019082706, z: 10.6170435}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.0338258, y: -8.230433e-11, z: 0.9994278}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.014492753623188406
+  - position: {x: -17.649649, y: 0.019082706, z: 13.412521}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.037695657, y: -0.0000000013425145, z: 0.9992893}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.01932367149758454
+  - position: {x: -17.723871, y: 0.0190827, z: 15.577137}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.026929885, y: -0.0000000027515794, z: 0.9996373}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.024154589371980676
+  - position: {x: -17.741259, y: 0.019082697, z: 17.202433}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.014929538, y: -0.00000000418011, z: 0.99988854}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.028985507246376812
+  - position: {x: -17.672813, y: 0.019082692, z: 18.379948}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.12205928, y: -0.0000000050093583, z: 0.9925228}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.033816425120772944
+  - position: {x: -17.489536, y: 0.019082688, z: 19.201225}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.34835, y: -0.0000000040315626, z: 0.9373645}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.03864734299516908
+  - position: {x: -17.162436, y: 0.019082686, z: 19.757812}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.668424, y: -6.769977e-10, z: 0.7437805}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.043478260869565216
+  - position: {x: -16.388197, y: 0.019082684, z: 20.080801}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.98392355, y: -2.4080338e-10, z: 0.1785899}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.04830917874396135
+  - position: {x: -15.00241, y: 0.019082686, z: 20.181183}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9999829, y: -1.5853621e-10, z: 0.0058392626}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.05314009661835749
+  - position: {x: -13.184418, y: 0.019082684, z: 20.120316}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9981263, y: -2.6157647e-11, z: -0.061188024}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.057971014492753624
+  - position: {x: -11.113581, y: 0.019082688, z: 19.95958}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99606353, y: -9.644331e-11, z: -0.08864262}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.06280193236714976
+  - position: {x: -8.969239, y: 0.019082686, z: 19.760332}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9956704, y: 9.714033e-11, z: -0.09295431}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.06763285024154589
+  - position: {x: -6.930747, y: 0.019082686, z: 19.583948}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9971969, y: 1.0716699e-10, z: -0.074821584}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.07246376811594203
+  - position: {x: -5.1774545, y: 0.019082686, z: 19.491798}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99981815, y: 0, z: -0.01906894}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.07729468599033816
+  - position: {x: -3.8887105, y: 0.019082686, z: 19.545246}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.98934007, y: 0, z: 0.14562389}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.0821256038647343
+  - position: {x: -3.2438657, y: 0.019082686, z: 19.805664}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.56487423, y: 0, z: 0.825177}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.08695652173913043
+  - position: {x: -2.9846458, y: 0.019082686, z: 20.227303}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.48698887, y: 2.7129848e-10, z: 0.8734082}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.09178743961352658
+  - position: {x: -2.732894, y: 0.019082688, z: 20.7201}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.42626387, y: 2.666029e-10, z: 0.90459883}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.0966183574879227
+  - position: {x: -2.4881315, y: 0.019082684, z: 21.278942}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.37862325, y: 2.4342925e-10, z: 0.9255509}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.10144927536231885
+  - position: {x: -2.2498837, y: 0.019082688, z: 21.898735}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.34085995, y: 2.9999728e-10, z: 0.9401141}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.10628019323671498
+  - position: {x: -2.0176716, y: 0.019082686, z: 22.574366}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.31061968, y: 0, z: 0.9505343}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.1111111111111111
+  - position: {x: -1.791019, y: 0.019082686, z: 23.300728}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.28620338, y: 0, z: 0.95816886}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.11594202898550725
+  - position: {x: -1.569449, y: 0.019082688, z: 24.072716}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.26638198, y: -5.0304433e-10, z: 0.96386755}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.12077294685990338
+  - position: {x: -1.3524845, y: 0.019082686, z: 24.885227}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.25026155, y: 0, z: 0.9681783}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.12560386473429952
+  - position: {x: -1.1396484, y: 0.019082686, z: 25.733154}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.23718505, y: 9.308825e-10, z: 0.9714645}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.13043478260869565
+  - position: {x: -0.92202246, y: 0.019082686, z: 26.996393}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.13473375, y: 1.4948158e-10, z: 0.99088186}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.13526570048309178
+  - position: {x: -0.7022169, y: 0.019082688, z: 28.924583}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.09766485, y: -2.3471567e-11, z: 0.99521935}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.14009661835748793
+  - position: {x: -0.49704775, y: 0.019082684, z: 31.317234}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.074941576, y: -1.0084736e-10, z: 0.9971879}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.14492753623188406
+  - position: {x: -0.3233315, y: 0.019082688, z: 33.97387}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.055899475, y: -1.5183924e-10, z: 0.9984364}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.1497584541062802
+  - position: {x: -0.19788386, y: 0.019082686, z: 36.69398}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.035622347, y: -2.3109169e-10, z: 0.9993653}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.15458937198067632
+  - position: {x: -0.13752124, y: 0.019082686, z: 39.277092}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009075093, y: 0, z: 0.9999588}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.15942028985507245
+  - position: {x: -0.1590597, y: 0.019082686, z: 41.52271}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.03385764, y: 0, z: 0.99942666}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.1642512077294686
+  - position: {x: -0.2793154, y: 0.019082684, z: 43.230347}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.12669878, y: 2.993003e-10, z: 0.9919413}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.16908212560386474
+  - position: {x: -0.5151044, y: 0.019082686, z: 44.199516}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.48937824, y: -6.771068e-10, z: 0.8720717}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.17391304347826086
+  - position: {x: -0.96028465, y: 0.019082684, z: 44.690464}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.7891693, y: -5.1176063e-10, z: 0.61417574}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.178743961352657
+  - position: {x: -1.6465224, y: 0.019082686, z: 45.10266}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.90127, y: -5.371809e-10, z: 0.43325794}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.18357487922705315
+  - position: {x: -2.4973462, y: 0.019082684, z: 45.444386}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9465565, y: -2.6979696e-10, z: 0.32253796}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.18840579710144928
+  - position: {x: -3.436285, y: 0.019082688, z: 45.723976}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9672474, y: 0, z: 0.25383553}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.1932367149758454
+  - position: {x: -4.3868675, y: 0.019082686, z: 45.949715}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9773457, y: 2.1728337e-10, z: 0.21164916}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.19806763285024154
+  - position: {x: -5.2726216, y: 0.019082686, z: 46.129932}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.98178244, y: 0, z: 0.19000849}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2028985507246377
+  - position: {x: -6.0170765, y: 0.019082684, z: 46.27292}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.98130566, y: 6.265211e-10, z: 0.19245574}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.20772946859903382
+  - position: {x: -6.5437613, y: 0.019082684, z: 46.386997}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.96758866, y: 0.0000000010208923, z: 0.25253156}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.21256038647342995
+  - position: {x: -6.7762046, y: 0.019082686, z: 46.48047}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5713826, y: -0.000000003952854, z: 0.82068384}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.21739130434782608
+  - position: {x: -6.9679074, y: 0.019082684, z: 46.576397}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.94302726, y: -8.1550355e-10, z: 0.33271542}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2222222222222222
+  - position: {x: -7.385507, y: 0.019082686, z: 46.71192}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9516655, y: -4.812055e-10, z: 0.3071365}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.22705314009661837
+  - position: {x: -7.972233, y: 0.019082684, z: 46.916435}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.93434304, y: -7.410395e-11, z: 0.35637495}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2318840579710145
+  - position: {x: -8.67132, y: 0.019082688, z: 47.21938}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.8974452, y: -2.52241e-10, z: 0.4411259}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.23671497584541062
+  - position: {x: -9.425997, y: 0.019082686, z: 47.650124}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.8343477, y: 2.2615074e-10, z: 0.5512384}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.24154589371980675
+  - position: {x: -10.179495, y: 0.019082686, z: 48.2381}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.7353673, y: 2.0734993e-10, z: 0.67766875}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2463768115942029
+  - position: {x: -10.875046, y: 0.019082686, z: 49.01272}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.59373385, y: 0, z: 0.80466145}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.25120772946859904
+  - position: {x: -11.455881, y: 0.019082686, z: 50.00338}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.41427657, y: 0, z: 0.910151}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2560386473429952
+  - position: {x: -11.865234, y: 0.019082686, z: 51.239502}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.21729916, y: 0, z: 0.97610503}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2608695652173913
+  - position: {x: -12.0334015, y: 0.019082686, z: 52.643494}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.031783633, y: 2.7011227e-11, z: 0.99949473}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.26570048309178745
+  - position: {x: -11.984587, y: 0.019082688, z: 54.10446}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.08686605, y: -3.4766412e-11, z: 0.99622}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.27053140096618356
+  - position: {x: -11.802878, y: 0.019082684, z: 55.60183}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.14437135, y: -3.3934452e-11, z: 0.9895236}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2753623188405797
+  - position: {x: -11.572369, y: 0.019082688, z: 57.115078}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.1481721, y: -1.3516069e-10, z: 0.98896164}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.28019323671497587
+  - position: {x: -11.377141, y: 0.019082686, z: 58.623615}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.099254295, y: -1.3735262e-10, z: 0.9950621}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.28502415458937197
+  - position: {x: -11.301288, y: 0.019082686, z: 60.106907}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.0081044, y: 1.4138002e-10, z: 0.99996716}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2898550724637681
+  - position: {x: -11.428898, y: 0.019082688, z: 61.544388}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.17984594, y: 0, z: 0.9836948}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2946859903381642
+  - position: {x: -11.844058, y: 0.019082686, z: 62.915504}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.40348122, y: 0, z: 0.9149879}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.2995169082125604
+  - position: {x: -12.630859, y: 0.019082686, z: 64.19971}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.6298788, y: 0, z: 0.7766934}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.30434782608695654
+  - position: {x: -14.002211, y: 0.019082686, z: 65.20373}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9082049, y: -6.9470163e-10, z: 0.4185259}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.30917874396135264
+  - position: {x: -15.978549, y: 0.019082686, z: 65.79966}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.98261446, y: -8.5093743e-10, z: 0.18565807}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3140096618357488
+  - position: {x: -18.355251, y: 0.01908268, z: 66.064896}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9987466, y: -9.269367e-10, z: 0.05005292}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3188405797101449
+  - position: {x: -20.927704, y: 0.01908268, z: 66.07692}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9994182, y: -7.154027e-10, z: -0.034108244}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.32367149758454106
+  - position: {x: -23.49128, y: 0.019082678, z: 65.91311}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.99591285, y: -4.1372986e-10, z: -0.09031943}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3285024154589372
+  - position: {x: -25.841362, y: 0.019082677, z: 65.65092}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9914914, y: 0, z: -0.13017197}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3333333333333333
+  - position: {x: -27.773335, y: 0.019082677, z: 65.36777}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9871544, y: 0.0000000012346723, z: -0.15976913}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.33816425120772947
+  - position: {x: -29.08257, y: 0.01908268, z: 65.1411}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9831949, y: 0.000000004377552, z: -0.18255891}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.34299516908212563
+  - position: {x: -29.564453, y: 0.019082686, z: 65.04834}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.34782608695652173
+  - position: {x: -29.643555, y: 0.019082678, z: 64.79658}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.2997432, y: -0.0000000076840445, z: -0.95401996}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3526570048309179
+  - position: {x: -29.855553, y: 0.019082678, z: 64.12184}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.29974332, y: -0.0000000019255697, z: -0.95401984}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.357487922705314
+  - position: {x: -30.16247, y: 0.019082675, z: 63.14497}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.29974294, y: 1.3615135e-10, z: -0.95401996}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.36231884057971014
+  - position: {x: -30.526348, y: 0.01908268, z: 61.986847}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.29974338, y: 0.0000000011436715, z: -0.95401984}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3671497584541063
+  - position: {x: -30.909203, y: 0.01908268, z: 60.768284}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.29974324, y: 0.0000000013070532, z: -0.9540199}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3719806763285024
+  - position: {x: -31.273075, y: 0.019082682, z: 59.610153}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.29974324, y: 0.0000000018153528, z: -0.95401996}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.37681159420289856
+  - position: {x: -31.579994, y: 0.019082684, z: 58.633293}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.29974264, y: 0.0000000018672193, z: -0.9540201}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.38164251207729466
+  - position: {x: -31.791992, y: 0.019082686, z: 57.958553}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.2997428, y: 0.0000000016338151, z: -0.95402}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3864734299516908
+  - position: {x: -31.871094, y: 0.019082686, z: 57.706787}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.391304347826087
+  - position: {x: -31.880722, y: 0.019082686, z: 57.027416}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.013560186, y: 2.6697408e-10, z: -0.9999081}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.3961352657004831
+  - position: {x: -31.903543, y: 0.019082688, z: 55.19209}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.011416338, y: 6.713456e-11, z: -0.99993485}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.40096618357487923
+  - position: {x: -31.930481, y: 0.019082686, z: 52.504944}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.008622576, y: -1.7179333e-11, z: -0.99996287}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4057971014492754
+  - position: {x: -31.952457, y: 0.019082688, z: 49.27017}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.00483123, y: -6.0741016e-11, z: -0.9999883}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4106280193236715
+  - position: {x: -31.960379, y: 0.019082686, z: 45.79189}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.00060877326, y: -5.9154744e-11, z: -0.9999998}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.41545893719806765
+  - position: {x: -31.945168, y: 0.019082688, z: 42.374287}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009069766, y: -6.2982244e-11, z: -0.9999589}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.42028985507246375
+  - position: {x: -31.897745, y: 0.019082688, z: 39.321514}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.024030305, y: 0, z: -0.9997112}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4251207729468599
+  - position: {x: -31.809021, y: 0.019082686, z: 36.93773}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.057606295, y: -2.1214325e-10, z: -0.99833935}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.42995169082125606
+  - position: {x: -31.669922, y: 0.019082686, z: 35.5271}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.19930284, y: 0, z: -0.9799379}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.43478260869565216
+  - position: {x: -31.375027, y: 0.019082686, z: 34.76164}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.5019001, y: 6.783594e-10, z: -0.8649256}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4396135265700483
+  - position: {x: -30.86878, y: 0.019082688, z: 34.106907}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.70044255, y: 0.0000000011670258, z: -0.7137088}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4444444444444444
+  - position: {x: -30.216866, y: 0.019082686, z: 33.557384}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.81552607, y: 0.0000000011406839, z: -0.5787203}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4492753623188406
+  - position: {x: -29.48501, y: 0.019082692, z: 33.107563}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.88144726, y: 0.0000000012162573, z: -0.4722824}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.45410628019323673
+  - position: {x: -28.738884, y: 0.01908269, z: 32.7519}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.92051667, y: 5.209815e-10, z: -0.39070335}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.45893719806763283
+  - position: {x: -28.044199, y: 0.01908269, z: 32.48489}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9447402, y: 0, z: -0.32782006}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.463768115942029
+  - position: {x: -27.466656, y: 0.019082692, z: 32.301003}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.96042293, y: -0.000000002399278, z: -0.27854577}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.46859903381642515
+  - position: {x: -27.071949, y: 0.019082688, z: 32.19472}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.97097045, y: -0.000000005713213, z: -0.23919952}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.47342995169082125
+  - position: {x: -26.925781, y: 0.019082686, z: 32.160522}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4782608695652174
+  - position: {x: -26.601894, y: 0.019082688, z: 32.12077}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.992964, y: 0.0000000030222362, z: -0.11841628}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4830917874396135
+  - position: {x: -25.722422, y: 0.019082692, z: 32.02152}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9943136, y: 8.7967444e-10, z: -0.10649199}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.48792270531400966
+  - position: {x: -24.425634, y: 0.019082688, z: 31.892754}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9958407, y: -3.530688e-11, z: -0.09111115}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4927536231884058
+  - position: {x: -22.849823, y: 0.019082692, z: 31.764484}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9975094, y: -6.1838096e-10, z: -0.07053347}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.4975845410628019
+  - position: {x: -21.133251, y: 0.01908269, z: 31.66669}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99913275, y: -5.9390737e-10, z: -0.041638482}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5024154589371981
+  - position: {x: -19.414207, y: 0.019082688, z: 31.629383}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9999985, y: -8.6532703e-10, z: 0.0017499109}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5072463768115942
+  - position: {x: -17.830965, y: 0.019082688, z: 31.682549}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9972891, y: -5.619187e-10, z: 0.07358246}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5120772946859904
+  - position: {x: -16.521803, y: 0.019082686, z: 31.856188}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.97734064, y: -7.185287e-10, z: 0.21167244}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5169082125603864
+  - position: {x: -15.625, y: 0.019082686, z: 32.180298}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.8441439, y: 0, z: 0.53611666}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5217391304347826
+  - position: {x: -15.005024, y: 0.019082686, z: 32.737236}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.6522544, y: 6.102187e-10, z: 0.7580001}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5265700483091788
+  - position: {x: -14.4377575, y: 0.019082688, z: 33.534863}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.5177996, y: 9.442019e-10, z: 0.85550195}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5314009661835749
+  - position: {x: -13.928601, y: 0.019082686, z: 34.4914}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.42842904, y: 8.8056407e-10, z: 0.9035754}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5362318840579711
+  - position: {x: -13.482962, y: 0.019082692, z: 35.525116}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.366837, y: 9.2117863e-10, z: 0.9302853}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5410628019323671
+  - position: {x: -13.106233, y: 0.01908269, z: 36.554214}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.3224318, y: 3.9199102e-10, z: 0.9465927}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5458937198067633
+  - position: {x: -12.80382, y: 0.01908269, z: 37.496956}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.28912237, y: 0, z: 0.9572921}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5507246376811594
+  - position: {x: -12.581123, y: 0.019082692, z: 38.271572}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.26330426, y: -0.0000000018060418, z: 0.96471286}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5555555555555556
+  - position: {x: -12.443544, y: 0.019082688, z: 38.796303}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.24274805, y: -0.00000000431149, z: 0.9700894}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5603864734299517
+  - position: {x: -12.396484, y: 0.019082686, z: 38.98938}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5652173913043478
+  - position: {x: -12.414563, y: 0.019082688, z: 39.0432}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.27705666, y: 0.000000016984586, z: 0.9608536}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5700483091787439
+  - position: {x: -12.4482355, y: 0.019082692, z: 39.204357}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.1437736, y: 0.0000000045321533, z: 0.9896106}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5748792270531401
+  - position: {x: -12.466651, y: 0.019082688, z: 39.472347}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.0015759772, y: -1.6105486e-10, z: 0.99999875}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5797101449275363
+  - position: {x: -12.438967, y: 0.019082692, z: 39.846714}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.14134747, y: -0.0000000023969817, z: 0.9899601}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5845410628019324
+  - position: {x: -12.334328, y: 0.01908269, z: 40.32695}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.27656645, y: -0.000000001865698, z: 0.9609948}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5893719806763285
+  - position: {x: -12.12189, y: 0.019082688, z: 40.912575}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.39770633, y: -0.0000000020828799, z: 0.9175127}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5942028985507246
+  - position: {x: -11.770804, y: 0.019082688, z: 41.60312}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.50158554, y: -9.641077e-10, z: 0.8651081}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.5990338164251208
+  - position: {x: -11.250222, y: 0.019082686, z: 42.398083}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.58791965, y: -7.906031e-10, z: 0.80891937}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6038647342995169
+  - position: {x: -10.529297, y: 0.019082686, z: 43.296997}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.65827876, y: 0, z: 0.7527743}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6086956521739131
+  - position: {x: -9.617948, y: 0.019082686, z: 44.172695}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.7740992, y: -0.0000000010306646, z: 0.63306445}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6135265700483091
+  - position: {x: -8.587034, y: 0.019082686, z: 44.905457}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.84950334, y: -0.0000000015191559, z: 0.52758324}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6183574879227053
+  - position: {x: -7.4971056, y: 0.01908268, z: 45.505928}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.8982305, y: -0.000000001902534, z: 0.43952483}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6231884057971014
+  - position: {x: -6.408724, y: 0.01908268, z: 45.984787}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9300838, y: -0.000000001622983, z: 0.3673474}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6280193236714976
+  - position: {x: -5.382437, y: 0.019082678, z: 46.352673}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.95130193, y: -0.0000000010095982, z: 0.3082608}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6328502415458938
+  - position: {x: -4.478805, y: 0.019082677, z: 46.620247}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9657222, y: 0, z: 0.25957787}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6376811594202898
+  - position: {x: -3.7583804, y: 0.019082677, z: 46.79818}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9757067, y: 0.000000003317796, z: 0.21908079}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.642512077294686
+  - position: {x: -3.2817187, y: 0.01908268, z: 46.89712}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.98273164, y: 0.00000001215718, z: 0.18503626}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6473429951690821
+  - position: {x: -3.109375, y: 0.019082686, z: 46.927734}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6521739130434783
+  - position: {x: -3.0267901, y: 0.019082678, z: 46.743034}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.40819183, y: -0.000000010023019, z: -0.91289616}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6570048309178744
+  - position: {x: -2.805464, y: 0.019082678, z: 46.24806}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.408192, y: -0.0000000025117022, z: -0.91289616}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6618357487922706
+  - position: {x: -2.4850357, y: 0.019082675, z: 45.531433}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.40819198, y: 1.7759508e-10, z: -0.9128961}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6666666666666666
+  - position: {x: -2.1051476, y: 0.01908268, z: 44.681847}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.4081919, y: 0.0000000014917984, z: -0.91289616}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6714975845410628
+  - position: {x: -1.7054379, y: 0.01908268, z: 43.787918}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.4081918, y: 0.000000001704912, z: -0.91289616}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6763285024154589
+  - position: {x: -1.3255492, y: 0.019082682, z: 42.93832}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.40819204, y: 0.000000002367935, z: -0.91289604}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6811594202898551
+  - position: {x: -1.0051212, y: 0.019082684, z: 42.221703}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.4081915, y: 0.0000000024355868, z: -0.91289634}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6859903381642513
+  - position: {x: -0.78379476, y: 0.019082686, z: 41.72672}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.40819165, y: 0.000000002131139, z: -0.9128962}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6908212560386473
+  - position: {x: -0.70121026, y: 0.019082686, z: 41.542023}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.6956521739130435
+  - position: {x: -0.73541594, y: 0.019082686, z: 41.10216}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.07753022, y: 5.3444993e-10, z: -0.99698997}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7004830917874396
+  - position: {x: -0.8270873, y: 0.019082688, z: 39.923325}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.07753023, y: 2.4431998e-10, z: -0.99699}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7053140096618358
+  - position: {x: -0.95980537, y: 0.019082686, z: 38.216652}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.07753021, y: 8.143999e-11, z: -0.99699}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7101449275362319
+  - position: {x: -1.1171517, y: 0.019082688, z: 36.193283}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.077530265, y: 9.772801e-11, z: -0.99698997}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.714975845410628
+  - position: {x: -1.2827072, y: 0.019082688, z: 34.06434}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.07753025, y: 0, z: -0.99698997}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7198067632850241
+  - position: {x: -1.4400535, y: 0.019082688, z: 32.040962}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.07753023, y: -2.1717335e-10, z: -0.99699}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7246376811594203
+  - position: {x: -1.5727715, y: 0.019082688, z: 30.334293}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.07753024, y: -2.7922287e-10, z: -0.99699}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7294685990338164
+  - position: {x: -1.6644428, y: 0.019082686, z: 29.15546}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.077530205, y: 0, z: -0.99698997}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7342995169082126
+  - position: {x: -1.6986485, y: 0.019082686, z: 28.715595}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7391304347826086
+  - position: {x: -1.8350378, y: 0.019082686, z: 28.52438}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806944, y: 0.0000000010039256, z: -0.8141216}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7439613526570048
+  - position: {x: -2.2005615, y: 0.019082688, z: 28.011927}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806944, y: 4.589375e-10, z: -0.8141216}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.748792270531401
+  - position: {x: -2.7297518, y: 0.019082686, z: 27.270008}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806947, y: 1.5297923e-10, z: -0.81412137}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7536231884057971
+  - position: {x: -3.3571432, y: 0.019082688, z: 26.390425}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806945, y: 1.8357503e-10, z: -0.81412154}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7584541062801933
+  - position: {x: -4.0172677, y: 0.019082688, z: 25.46494}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806945, y: 0, z: -0.81412154}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7632850241545893
+  - position: {x: -4.644659, y: 0.019082688, z: 24.585352}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806948, y: -4.079448e-10, z: -0.8141213}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7681159420289855
+  - position: {x: -5.173849, y: 0.019082688, z: 23.843437}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806943, y: -5.2449994e-10, z: -0.81412166}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7729468599033816
+  - position: {x: -5.539373, y: 0.019082686, z: 23.33098}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.5806949, y: 0, z: -0.81412125}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7777777777777778
+  - position: {x: -5.675762, y: 0.019082686, z: 23.139765}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.782608695652174
+  - position: {x: -6.1448474, y: 0.019082686, z: 23.127888}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996796, y: 5.025085e-10, z: -0.025311237}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7874396135265701
+  - position: {x: -7.4019966, y: 0.019082688, z: 23.096058}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996796, y: 2.2971815e-10, z: -0.025311267}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7922705314009661
+  - position: {x: -9.222048, y: 0.019082686, z: 23.049973}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996797, y: 7.657273e-11, z: -0.02531132}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.7971014492753623
+  - position: {x: -11.379841, y: 0.019082688, z: 22.995344}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996796, y: 9.1887255e-11, z: -0.025311178}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8019323671497585
+  - position: {x: -13.650215, y: 0.019082688, z: 22.937859}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996796, y: 0, z: -0.025311181}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8067632850241546
+  - position: {x: -15.808007, y: 0.019082688, z: 22.883223}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.99967957, y: -2.0419391e-10, z: -0.02531142}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8115942028985508
+  - position: {x: -17.628057, y: 0.019082688, z: 22.83714}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996796, y: -2.6253502e-10, z: -0.025311435}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8164251207729468
+  - position: {x: -18.885206, y: 0.019082686, z: 22.80531}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.9996796, y: 0, z: -0.025311846}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.821256038647343
+  - position: {x: -19.354292, y: 0.019082686, z: 22.793432}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8260869565217391
+  - position: {x: -19.442791, y: 0.019082686, z: 22.613058}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.44048506, y: 0.0000000011736032, z: -0.89776}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8309178743961353
+  - position: {x: -19.679974, y: 0.019082688, z: 22.129658}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.44048506, y: 5.365045e-10, z: -0.89776}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8357487922705314
+  - position: {x: -20.023352, y: 0.019082686, z: 21.429804}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.44048503, y: 1.7883484e-10, z: -0.89776}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8405797101449275
+  - position: {x: -20.430456, y: 0.019082688, z: 20.600088}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.4404848, y: 2.146017e-10, z: -0.8977601}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8454106280193237
+  - position: {x: -20.858795, y: 0.019082688, z: 19.727077}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.44048512, y: 0, z: -0.89776}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8502415458937198
+  - position: {x: -21.265896, y: 0.019082688, z: 18.89736}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.4404851, y: -4.7689264e-10, z: -0.89776}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.855072463768116
+  - position: {x: -21.609276, y: 0.019082688, z: 18.19751}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.44048437, y: -6.131477e-10, z: -0.89776033}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8599033816425121
+  - position: {x: -21.846457, y: 0.019082686, z: 17.714108}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.44048578, y: 0, z: -0.89775956}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8647342995169082
+  - position: {x: -21.934958, y: 0.019082686, z: 17.533733}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8695652173913043
+  - position: {x: -21.926533, y: 0.019082686, z: 16.677109}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009835937, y: 2.752473e-10, z: -0.9999516}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8743961352657005
+  - position: {x: -21.903948, y: 0.019082688, z: 14.381357}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009835974, y: 1.2582735e-10, z: -0.9999516}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8792270531400966
+  - position: {x: -21.871256, y: 0.019082686, z: 11.057652}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009836053, y: 4.194245e-11, z: -0.99995166}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8840579710144928
+  - position: {x: -21.832497, y: 0.019082688, z: 7.1171846}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009835989, y: 5.0330937e-11, z: -0.99995166}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8888888888888888
+  - position: {x: -21.791712, y: 0.019082688, z: 2.9711208}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.00983599, y: 0, z: -0.99995166}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.893719806763285
+  - position: {x: -21.752953, y: 0.019082688, z: -0.9693501}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009836025, y: -1.11846546e-10, z: -0.99995166}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.8985507246376812
+  - position: {x: -21.72026, y: 0.019082688, z: -4.2930517}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009835974, y: -1.4380268e-10, z: -0.9999516}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9033816425120773
+  - position: {x: -21.697678, y: 0.019082686, z: -6.5888047}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.009835681, y: 0, z: -0.9999516}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9082125603864735
+  - position: {x: -21.68925, y: 0.019082686, z: -7.445429}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9130434782608695
+  - position: {x: -21.53086, y: 0.019082686, z: -7.449781}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99962276, y: 0.0000000014881301, z: -0.027464012}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9178743961352657
+  - position: {x: -21.106375, y: 0.019082688, z: -7.461444}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9996228, y: 6.802885e-10, z: -0.02746399}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9227053140096618
+  - position: {x: -20.491817, y: 0.019082686, z: -7.4783273}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9996228, y: 2.2676279e-10, z: -0.02746398}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.927536231884058
+  - position: {x: -19.763222, y: 0.019082688, z: -7.4983463}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99962276, y: 2.7211536e-10, z: -0.02746399}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9323671497584541
+  - position: {x: -18.99661, y: 0.019082688, z: -7.5194073}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99962276, y: 0, z: -0.027464058}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9371980676328503
+  - position: {x: -18.268013, y: 0.019082688, z: -7.539425}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9996228, y: -6.047008e-10, z: -0.027463825}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9420289855072463
+  - position: {x: -17.653458, y: 0.019082688, z: -7.5563097}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.9996228, y: -7.7747286e-10, z: -0.027463974}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9468599033816425
+  - position: {x: -17.22897, y: 0.019082686, z: -7.567972}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.99962276, y: 0, z: -0.027464079}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9516908212560387
+  - position: {x: -17.07058, y: 0.019082686, z: -7.572324}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0, y: 0, z: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9565217391304348
+  - position: {x: -17.08338, y: 0.019082684, z: -7.9623423}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.033784986, y: -0.000000004092332, z: -0.9994291}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.961352657004831
+  - position: {x: -17.117195, y: 0.019082682, z: -8.905891}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.03793589, y: -0.0000000045301722, z: -0.99928015}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.966183574879227
+  - position: {x: -17.16514, y: 0.019082673, z: -10.063212}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.045757674, y: -0.000000005254111, z: -0.99895257}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9710144927536232
+  - position: {x: -17.220343, y: 0.01908267, z: -11.094553}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.06596786, y: -0.0000000067621437, z: -0.99782175}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9758454106280193
+  - position: {x: -17.275913, y: 0.019082664, z: -11.660151}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.23667271, y: -0.000000014659058, z: -0.97158945}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9806763285024155
+  - position: {x: -17.324974, y: 0.019082664, z: -11.42025}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.057468608, y: -5.4668065e-10, z: 0.99834734}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9855072463768116
+  - position: {x: -17.360645, y: 0.019082665, z: -10.035093}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.012882186, y: 0.0000000019984527, z: 0.99991703}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9903381642512077
+  - position: {x: -17.376041, y: 0.019082671, z: -7.164924}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: -0.0007969903, y: 0.000000002666209, z: 0.99999964}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0.9951690821256038
+  - position: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.004828591, y: 0.000000003111295, z: 0.9999884}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 1
+  _nodes: []
+--- !u!4 &1080510059
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1080510057}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1247149465
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1854851020}
+    m_Modifications:
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.475
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8248654723436443119, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      propertyPath: m_Name
+      value: Car 5
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6553394138149505124, guid: ef60145119988024a9adbed0236dcb4f,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 777742345}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ef60145119988024a9adbed0236dcb4f, type: 3}
+--- !u!1001 &1688504896
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449477921853995102, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6015318608055159665, guid: 51a5ea52059f0d84f8711f6bbc6399f1,
+        type: 3}
+      propertyPath: m_Name
+      value: City
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 51a5ea52059f0d84f8711f6bbc6399f1, type: 3}
+--- !u!1 &1854851018
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1854851020}
+  - component: {fileID: 1854851019}
+  m_Layer: 0
+  m_Name: Car parent
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1854851019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1854851018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ddc1a2536715a24095c464a2c394d5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  updateMethod: 0
+  _spline: {fileID: 1080510058}
+  _autoUpdate: 1
+  _rotationModifier:
+    blend: 1
+    useClippedPercent: 0
+    keys: []
+  _offsetModifier:
+    blend: 1
+    useClippedPercent: 0
+    keys: []
+  _colorModifier:
+    blend: 1
+    useClippedPercent: 0
+    keys: []
+  _sizeModifier:
+    blend: 1
+    useClippedPercent: 0
+    keys: []
+  _clipFromSample:
+    position: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.004828665, y: 0.0000000029665836, z: 0.9999884}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0
+  _clipToSample:
+    position: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.004828591, y: 0.000000003111295, z: 0.9999884}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 1
+  _loopSamples: 0
+  _clipFrom: 0
+  _clipTo: 1
+  animClipFrom: 0
+  animClipTo: 1
+  multithreaded: 0
+  buildOnAwake: 1
+  buildOnEnable: 0
+  applyDirectionRotation: 1
+  useTriggers: 0
+  triggerGroup: 0
+  _direction: 1
+  _dontLerpDirection: 0
+  _physicsMode: 0
+  _motion:
+    _hasOffset: 0
+    _hasRotationOffset: 0
+    _offset: {x: 0, y: 0}
+    _rotationOffset: {x: 0, y: 0, z: 0}
+    _baseScale: {x: 1, y: 1, z: 1}
+    _2dMode: 0
+    velocityHandleMode: 0
+    applyPositionX: 1
+    applyPositionY: 1
+    applyPositionZ: 1
+    applyPosition2D: 1
+    retainLocalPosition: 0
+    direction: 1
+    applyRotationX: 1
+    applyRotationY: 1
+    applyRotationZ: 1
+    applyRotation2D: 1
+    retainLocalRotation: 0
+    applyScaleX: 0
+    applyScaleY: 0
+    applyScaleZ: 0
+    targetUser: {fileID: 1854851019}
+  targetRigidbody: {fileID: 0}
+  targetRigidbody2D: {fileID: 0}
+  targetTransform: {fileID: 1854851020}
+  _result:
+    position: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+    up: {x: 0, y: 1, z: 0}
+    forward: {x: 0.004828665, y: 0.0000000029665836, z: 0.9999884}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 1
+    percent: 0
+  wrapMode: 0
+  followMode: 0
+  autoStartPosition: 0
+  _follow: 1
+  _startPosition: 0
+  preserveUniformSpeedWithOffset: 0
+  _followSpeed: 3
+  _followDuration: 1
+  _speedModifier:
+    blend: 1
+    useClippedPercent: 0
+    keys: []
+  _unityOnEndReached:
+    m_PersistentCalls:
+      m_Calls: []
+  _unityOnBeginningReached:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!4 &1854851020
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1854851018}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0000000014832877, y: 0.0024143397, z: 3.5811703e-12, w: 0.9999971}
+  m_LocalPosition: {x: -17.36429, y: 0.019082686, z: -2.4699857}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 65482154}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 203844589}
+  - {fileID: 1688504896}
+  - {fileID: 1080510059}
+  - {fileID: 1854851020}
